@@ -67,7 +67,7 @@ Get a key from [ElevenLabs API Settings](https://elevenlabs.io/app/settings/api-
 | Repository | Purpose | README |
 | --- | --- | --- |
 | [hongkongkiwi/elevenlabs-cli](https://github.com/hongkongkiwi/elevenlabs-cli) | Main CLI source and docs | [Open](https://github.com/hongkongkiwi/elevenlabs-cli/blob/main/README.md) |
-| [hongkongkiwi/homebrew-elevenlabs-cli](https://github.com/hongkongkiwi/homebrew-elevenlabs-cli) | Homebrew tap | [Open](https://github.com/hongkongkiwi/homebrew-elevenlabs-cli/blob/main/README.md) |
+| [hongkongkiwi/homebrew-tap](https://github.com/hongkongkiwi/homebrew-tap) | Homebrew tap | [Open](https://github.com/hongkongkiwi/homebrew-tap/blob/main/README.md) |
 | [hongkongkiwi/scoop-elevenlabs-cli](https://github.com/hongkongkiwi/scoop-elevenlabs-cli) | Scoop bucket | [Open](https://github.com/hongkongkiwi/scoop-elevenlabs-cli/blob/main/README.md) |
 | [hongkongkiwi/action-elevenlabs-cli](https://github.com/hongkongkiwi/action-elevenlabs-cli) | GitHub Actions integration | [Open](https://github.com/hongkongkiwi/action-elevenlabs-cli/blob/main/README.md) |
 
