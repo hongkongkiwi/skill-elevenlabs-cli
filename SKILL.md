@@ -353,7 +353,7 @@ elevenlabs interactive
 ## Related Resources
 
 - **Main Repository**: [hongkongkiwi/elevenlabs-cli](https://github.com/hongkongkiwi/elevenlabs-cli)
-- **Homebrew Tap**: [hongkongkiwi/homebrew-elevenlabs-cli](https://github.com/hongkongkiwi/homebrew-elevenlabs-cli)
+- **Homebrew Tap**: [hongkongkiwi/homebrew-tap](https://github.com/hongkongkiwi/homebrew-tap)
 - **Scoop Bucket**: [hongkongkiwi/scoop-elevenlabs-cli](https://github.com/hongkongkiwi/scoop-elevenlabs-cli)
 - **ElevenLabs API Docs**: https://elevenlabs.io/docs/api-reference
 - **API Keys**: https://elevenlabs.io/app/settings/api-keys
